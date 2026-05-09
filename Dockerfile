@@ -1,5 +1,5 @@
 # Use an official Node.js runtime as a base image
-FROM node:24-alpine@sha256:682368d8253e0c3364b803956085c456a612d738bd635926d73fa24db3ce53d7
+FROM node:24-alpine@sha256:d1b3b4da11eefd5941e7f0b9cf17783fc99d9c6fc34884a665f40a06dbdfc94f
 
 # Define build argument with a default value can be stage or prod
 ARG MODE=prod 
